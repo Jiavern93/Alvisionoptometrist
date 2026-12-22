@@ -11229,3 +11229,7 @@ html, body {
     width: 100%;
 }
 
+/*Article vertical video */
+.ratio-9x16 {
+    --bs-aspect-ratio: 177.78%;
+}

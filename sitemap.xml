@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.alvisionoptometrist.com.my/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://www.alvisionoptometrist.com.my/eye-health-tips.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://www.alvisionoptometrist.com.my/eye-health-tips/what-are-cataracts.html</loc>
-    <lastmod>2026-12-06</lastmod> 
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.alvisionoptometrist.com.my/eye-health-tips/digital-eye-strain.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

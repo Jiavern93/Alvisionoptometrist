@@ -58,7 +58,7 @@
               "publisher": {
                 "@id": "https://www.alvisionoptometrist.com.my/#business"
               },
-              "inLanguage": "en"
+              "inLanguage": "en-MY"
             },
             {
               "@type": "BreadcrumbList",
@@ -163,8 +163,8 @@
                 <button class="btn btn-primary rounded-pill px-4 m-1 filter-btn active" data-filter="all">All Posts</button>
                 <button class="btn btn-outline-primary rounded-pill px-4 m-1 filter-btn" data-filter="conditions">Common Eye Conditions</button>
                 <button class="btn btn-outline-primary rounded-pill px-4 m-1 filter-btn" data-filter="children">Children's Vision</button>
-                <button class="btn btn-outline-primary rounded-pill px-4 m-1 filter-btn" data-filter="digital">Digital Eye Strain</button>
                 <button class="btn btn-outline-primary rounded-pill px-4 m-1 filter-btn" data-filter="lens">Spectacles & Contact Lenses</button>
+                <button class="btn btn-outline-primary rounded-pill px-4 m-1 filter-btn" data-filter="tips">Eye Care Tips & Updates</button>
             </div>
 
             <!-- Your 3 Cards Container -->
@@ -192,9 +192,9 @@
                 </div>
                             
                 <!-- Card 2 -->
-                <div class="col-12 col-md-4 portfolio-item" data-category="digital">
+                <div class="col-12 col-md-4 portfolio-item" data-category="conditions lens">
                     <div class="card h-100 border-0 shadow rounded-4 overflow-hidden">
-                        <a href="#">
+                        <a href="eye-health-tips/digital-eye-strain.html">
                             <img class="card-img-top" src="assets/img/Blog 2 Digital Eye Strain.jpg" alt="Digital eye strain tips" style="height: 220px; object-fit: cover;">
                         </a>
                         <div class="card-body p-4">
@@ -202,7 +202,7 @@
                                 <h5 class="card-title fw-bold mb-3" data-i18n="tips.2.title">Digital Eye Strain: Why Your Eyes Feel Tired After Screen Use?</h5>
                             </a>
                             <p class="card-text text-muted mb-4" data-i18n="tips.2.desc">Discover common causes of digital eye strain and practical ways to make screen time more comfortable.</p>
-                            <a href="#" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2" data-i18n="tips.readmore">
+                            <a href="eye-health-tips/digital-eye-strain.html" class="btn btn-outline-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2" data-i18n="tips.readmore">
                                 Read more
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
                                     <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
@@ -396,6 +396,15 @@
                             style="width: 40px; height: 40px; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 0.75rem;">
                                 小红书
                             </a>
+
+                            <!-- YouTube -->
+                            <a href="https://www.youtube.com/@AlvisionOptometrist%E5%84%AA%E8%A6%96"
+                            target="_blank"
+                            aria-label="YouTube"
+                            class="d-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 40px; height: 40px; color: #ffffff; text-decoration: none; font-size: 1.25rem;">
+                                <i class="bi bi-youtube"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -508,9 +517,10 @@
                         // 2. Get the category to filter
                         const filterValue = this.getAttribute('data-filter');
 
-                        // 3. Loop through cards and hide/show
+                        // 3. Loop through cards and hide/show (supports multiple categories)
                         cards.forEach(card => {
-                            if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                            const categories = (card.getAttribute('data-category') || '').split(' ');
+                            if (filterValue === 'all' || categories.includes(filterValue)) {
                                 card.style.display = 'block'; // Show it
                             } else {
                                 card.style.display = 'none';  // Hide it
